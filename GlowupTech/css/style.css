@@ -1,0 +1,27 @@
+/* Custom Modular CSS for Glow Up Tech */
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Error message styling for JS validation */
+.error-msg {
+  color: #ef4444; /* Tailwind red-500 */
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+  display: block;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #7c3aed;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6d28d9;
+}

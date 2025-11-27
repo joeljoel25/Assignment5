@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glow Up Tech | Contact</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-slate-900 text-slate-200 font-inter flex flex-col min-h-screen">
+
+<header class="fixed w-full z-50 bg-slate-900/90 backdrop-blur-sm border-b border-slate-700">
+  <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+    <a href="index.html" class="text-2xl font-bold text-purple-400">GLOW UP<span class="text-white">TECH</span></a>
+    <nav class="hidden md:flex space-x-8">
+      <a href="index.html" class="hover:text-purple-400 transition">Home</a>
+      <a href="about.html" class="hover:text-purple-400 transition">About</a>
+      <a href="services.html" class="hover:text-purple-400 transition">Services</a>
+      <a href="products.html" class="hover:text-purple-400 transition">Products</a>
+      <a href="blog.html" class="hover:text-purple-400 transition">Blog</a>
+      <a href="contact.html" class="text-purple-400 font-bold transition">Contact</a>
+    </nav>
+    <button id="menu-btn" class="md:hidden text-white"><svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg></button>
+  </div>
+  <div id="mobile-menu" class="hidden md:hidden bg-slate-800 absolute w-full border-b border-slate-700">
+    <a href="index.html" class="block px-6 py-3 hover:bg-slate-700">Home</a>
+    <a href="about.html" class="block px-6 py-3 hover:bg-slate-700">About</a>
+    <a href="services.html" class="block px-6 py-3 hover:bg-slate-700">Services</a>
+    <a href="products.html" class="block px-6 py-3 hover:bg-slate-700">Products</a>
+    <a href="blog.html" class="block px-6 py-3 hover:bg-slate-700">Blog</a>
+    <a href="contact.html" class="block px-6 py-3 hover:bg-slate-700 text-purple-400">Contact</a>
+  </div>
+</header>
+
+<main class="pt-24 flex-grow container mx-auto px-6">
+  <div class="flex flex-col md:flex-row gap-12">
+
+    <!-- Contact Info -->
+    <div class="md:w-1/2" data-aos="fade-right">
+      <h1 class="text-4xl font-bold mb-6 text-white">Get In Touch</h1>
+      <p class="text-gray-400 mb-8">We'd love to hear from you. Fill out the form or visit our HQ.</p>
+
+      <div class="space-y-4">
+        <div class="flex items-center space-x-3">
+          <span class="text-purple-400 font-bold">Email:</span>
+          <span>hello@glowuptech.com</span>
+        </div>
+        <div class="flex items-center space-x-3">
+          <span class="text-purple-400 font-bold">Phone:</span>
+          <span>+1 (555) 123-4567</span>
+        </div>
+        <div class="flex items-center space-x-3">
+          <span class="text-purple-400 font-bold">HQ:</span>
+          <span>123 Tech Avenue, Silicon Valley, CA</span>
+        </div>
+      </div>
+
+      <!-- Embedded Map (Google Maps Iframe Placeholder) -->
+      <div class="mt-8 w-full h-64 bg-slate-800 rounded-lg overflow-hidden">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3168.639290621062!2d-122.08624618469227!3d37.422065979825215!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fba02425dad8f%3A0x6c296c66619367e0!2sGoogleplex!5e0!3m2!1sen!2sus!4v1615412345678!5m2!1sen!2sus"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- Validated Form -->
+    <div class="md:w-1/2 bg-slate-800 p-8 rounded-xl shadow-lg" data-aos="fade-left">
+      <form id="contactForm" name="contact" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact" />
+
+        <div class="mb-4">
+          <label for="name" class="block text-sm font-bold mb-2 text-purple-400">Name</label>
+          <input type="text" id="name" name="name" class="w-full p-3 rounded bg-slate-900 border border-slate-700 focus:border-purple-500 focus:outline-none text-white" placeholder="John Doe">
+        </div>
+
+        <div class="mb-4">
+          <label for="email" class="block text-sm font-bold mb-2 text-purple-400">Email</label>
+          <input type="email" id="email" name="email" class="w-full p-3 rounded bg-slate-900 border border-slate-700 focus:border-purple-500 focus:outline-none text-white" placeholder="john@example.com">
+        </div>
+
+        <div class="mb-4">
+          <label for="tel" class="block text-sm font-bold mb-2 text-purple-400">Telephone</label>
+          <input type="tel" id="tel" name="tel" class="w-full p-3 rounded bg-slate-900 border border-slate-700 focus:border-purple-500 focus:outline-none text-white" placeholder="555-123-4567">
+        </div>
+
+        <div class="mb-4">
+          <label for="address" class="block text-sm font-bold mb-2 text-purple-400">Address</label>
+          <input type="text" id="address" name="address" class="w-full p-3 rounded bg-slate-900 border border-slate-700 focus:border-purple-500 focus:outline-none text-white" placeholder="123 Main St">
+        </div>
+
+        <div class="mb-6">
+          <label for="message" class="block text-sm font-bold mb-2 text-purple-400">Message</label>
+          <textarea id="message" name="message" rows="4" class="w-full p-3 rounded bg-slate-900 border border-slate-700 focus:border-purple-500 focus:outline-none text-white" placeholder="Your message..."></textarea>
+        </div>
+
+        <button type="submit" class="w-full bg-purple-600 text-white font-bold py-3 rounded hover:bg-purple-500 transition shadow-lg shadow-purple-600/40">Send Message</button>
+      </form>
+    </div>
+
+  </div>
+</main>
+
+<footer class="bg-black py-10 mt-10 border-t border-slate-800 text-center">
+  <p class="text-gray-500">&copy; 2025 Glow Up Tech.</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

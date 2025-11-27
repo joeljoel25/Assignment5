@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glow Up Tech | Services</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-slate-900 text-slate-200 font-inter flex flex-col min-h-screen">
+
+<!-- Header -->
+<header class="fixed w-full z-50 bg-slate-900/90 backdrop-blur-sm border-b border-slate-700">
+  <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+    <a href="index.html" class="text-2xl font-bold text-purple-400">GLOW UP<span class="text-white">TECH</span></a>
+    <nav class="hidden md:flex space-x-8">
+      <a href="index.html" class="hover:text-purple-400 transition">Home</a>
+      <a href="about.html" class="hover:text-purple-400 transition">About</a>
+      <a href="services.html" class="text-purple-400 font-bold transition">Services</a>
+      <a href="products.html" class="hover:text-purple-400 transition">Products</a>
+      <a href="blog.html" class="hover:text-purple-400 transition">Blog</a>
+      <a href="contact.html" class="bg-purple-600 px-4 py-2 rounded hover:bg-purple-500 transition text-white">Contact</a>
+    </nav>
+    <button id="menu-btn" class="md:hidden text-white"><svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg></button>
+  </div>
+  <div id="mobile-menu" class="hidden md:hidden bg-slate-800 absolute w-full border-b border-slate-700">
+    <a href="index.html" class="block px-6 py-3 hover:bg-slate-700">Home</a>
+    <a href="about.html" class="block px-6 py-3 hover:bg-slate-700">About</a>
+    <a href="services.html" class="block px-6 py-3 hover:bg-slate-700 text-purple-400">Services</a>
+    <a href="products.html" class="block px-6 py-3 hover:bg-slate-700">Products</a>
+    <a href="blog.html" class="block px-6 py-3 hover:bg-slate-700">Blog</a>
+    <a href="contact.html" class="block px-6 py-3 hover:bg-slate-700">Contact</a>
+  </div>
+</header>
+
+<main class="pt-24 flex-grow container mx-auto px-6">
+  <section class="py-10 text-center">
+    <h1 class="text-4xl font-bold mb-4">Our Expertise</h1>
+    <p class="text-gray-400">Providing top-tier digital solutions for modern businesses.</p>
+  </section>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+    <!-- Service 1 -->
+    <article class="bg-slate-800 p-8 rounded-lg border-l-4 border-purple-500" data-aos="fade-right">
+      <h2 class="text-2xl font-bold text-white mb-2">Web Development</h2>
+      <p class="text-gray-400 mb-4">
+        Web development is the process of building, designing, and maintaining websites and web applications that run on the internet. It involves everything from how a site looks to how it works behind the scenes.      </p>
+      <ul class="list-disc list-inside text-purple-300">
+        <li>Responsive Design</li>
+        <li>E-commerce Solutions</li>
+        <li>CMS Integration</li>
+      </ul>
+    </article>
+
+    <!-- Service 2 -->
+    <article class="bg-slate-800 p-8 rounded-lg border-l-4 border-blue-500" data-aos="fade-left">
+      <h2 class="text-2xl font-bold text-white mb-2">Cybersecurity</h2>
+      <p class="text-gray-400 mb-4">
+        Cyber security is the practice of protecting computers, networks, data, and digital systems from attacks, damage, or unauthorized access.      </p>
+      <ul class="list-disc list-inside text-blue-300">
+        <li>Penetration Testing</li>
+        <li>Cloud Security</li>
+        <li>Data Encryption</li>
+      </ul>
+    </article>
+
+    <!-- Service 3 -->
+    <article class="bg-slate-800 p-8 rounded-lg border-l-4 border-pink-500" data-aos="fade-right">
+      <h2 class="text-2xl font-bold text-white mb-2">SEO & Marketing</h2>
+      <p class="text-gray-400 mb-4">
+        SEO (Search Engine Optimization) and digital marketing are two essential components of online success. While they can work separately, they are most powerful when used together to increase visibility, attract customers, and build long-term brand growth.      <ul class="list-disc list-inside text-pink-300">
+        <li>Keyword Research</li>
+        <li>Content Strategy</li>
+        <li>Analytics Reporting</li>
+      </ul>
+    </article>
+
+    <!-- Service 4 -->
+    <article class="bg-slate-800 p-8 rounded-lg border-l-4 border-green-500" data-aos="fade-left">
+      <h2 class="text-2xl font-bold text-white mb-2">Cloud Infrastructure</h2>
+      <p class="text-gray-400 mb-4">
+        Cloud infrastructure refers to the combination of hardware and software that delivers computing resources over the internet instead of on local physical machines.      </p>
+      <ul class="list-disc list-inside text-green-300">
+        <li>AWS & Azure Setup</li>
+        <li>Server Maintenance</li>
+        <li>Scalable Architecture</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer class="bg-black py-10 mt-10 border-t border-slate-800 text-center">
+  <p class="text-gray-500">&copy; 2025 Glow Up Tech.</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
